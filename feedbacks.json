@@ -1,0 +1,30 @@
+[
+  {
+    "id": "dbee8c79-2777-4dd6-92d5-e34c62588f56",
+    "userId": "7dab2c90-e631-46fe-830a-5631260dc95b",
+    "userName": "Layara Laksadi",
+    "userEmail": "laksadilayara@gmail.com",
+    "title": "Add Dark Mode Theme",
+    "content": "It would be amazing if you could add a dark mode option! Many users like me prefer dark themes for night-time browsing. It reduces eye strain and looks more modern. Plus, it would match the purple-green theme beautifully in dark version.",
+    "rating": 4,
+    "category": "feature",
+    "likes": [],
+    "comments": [],
+    "createdAt": "2026-05-01T19:26:55.414Z",
+    "updatedAt": "2026-05-01T19:26:55.414Z"
+  },
+  {
+    "id": "794defd2-4cae-4729-9607-004ffef743e4",
+    "userId": "7dab2c90-e631-46fe-830a-5631260dc95b",
+    "userName": "Layara Laksadi",
+    "userEmail": "laksadilayara@gmail.com",
+    "title": "Add search functionality for feedbacks",
+    "content": "The website works great on mobile browser, but having a dedicated mobile app would take this platform to the next level. Push notifications for new feedback and likes would increase engagement significantly.",
+    "rating": 3,
+    "category": "feature",
+    "likes": [],
+    "comments": [],
+    "createdAt": "2026-05-01T19:27:42.850Z",
+    "updatedAt": "2026-05-01T19:27:42.850Z"
+  }
+]
